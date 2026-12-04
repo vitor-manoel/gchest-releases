@@ -47,6 +47,13 @@ Fotos de perfil, capas e dados da biblioteca ficam armazenados localmente. Jogos
 
 Para atualizar, abra **Configurações → Atualizações**. Depois do download, escolha quando aplicar a atualização e reiniciar.
 
+## Roadmap
+
+- **Sincronização de saves em nuvem** para continuar o progresso entre dispositivos.
+- **Novas opções de temas** para personalizar a aparência do GChest.
+- **Melhorias na interface e na navegação das configurações**, com atenção ao uso por controle.
+- **Contabilizar o tempo jogado em cada jogo
+
 ## Ajude a melhorar o GChest
 
 Teste com seu controle ou emulador e conte como foi. Se encontrar um problema, inclua a versão do GChest, o modelo do controle ou o nome do emulador quando relevante, e os passos para reproduzir. [Relatar um problema ou sugerir uma melhoria](https://github.com/vitor-manoel/gchest-releases/issues)
