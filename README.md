@@ -17,13 +17,6 @@
 - **Perfis de jogador.** Todos acessam a mesma biblioteca. Cada perfil tem nome, favoritos e histórico próprios, além de uma foto opcional.
 - **Capas e fundos por jogo.** Use uma capa diferente para cada visualização, ou reutilize a mesma. Também dá para escolher um título em imagem e um fundo.
 
-<details>
-<summary>Ver a biblioteca em grade</summary>
-
-![Grade de jogos do GChest, com pesquisa e filtros à esquerda e ações à direita](assets/grade.png)
-
-</details>
-
 ## Primeiros passos
 
 1. Baixe e execute [GChest-win-x64-Setup.exe](https://github.com/vitor-manoel/gchest-releases/releases/latest/download/GChest-win-x64-Setup.exe).
