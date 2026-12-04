@@ -52,7 +52,6 @@ Para atualizar, abra **Configurações → Atualizações**. Depois do download,
 - **Sincronização de saves em nuvem** para continuar o progresso entre dispositivos.
 - **Novas opções de temas** para personalizar a aparência do GChest.
 - **Melhorias na interface e na navegação das configurações**, com atenção ao uso por controle.
-- **Contabilizar o tempo jogado em cada jogo
 
 ## Ajude a melhorar o GChest
 
