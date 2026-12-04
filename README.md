@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/gchest.png" alt="" width="48" height="48">
-</p>
-
 <h1 align="center">GChest</h1>
 
 <p align="center">
